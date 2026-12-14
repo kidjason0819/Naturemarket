@@ -1,0 +1,40 @@
+# Local environments and build output
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*credentials*
+*secret*
+*token*
+*api_key*
+
+# Private market and account material
+data/
+datasets/
+raw/
+results/
+reports/
+artifacts/
+private/
+*.csv
+*.parquet
+*.sqlite
+*.db
+*.log
+
+# Local approval record
+PUBLICATION_REVIEW_LOCAL.md
