@@ -30,6 +30,10 @@ python -m unittest discover -s tests -v
 
 The package depends on NumPy and pandas. It downloads no data and requires no API keys.
 
+## Development
+
+Every push and pull request runs package installation, tests, the synthetic example, and a wheel build on Linux and Windows. See [ROADMAP.md](ROADMAP.md) for planned work and [CHANGELOG.md](CHANGELOG.md) for released functionality.
+
 ## Run the synthetic example
 
 ```bash
